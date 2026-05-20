@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.env
+.env.local
+
+# Playwright
+/playwright-report/
+/test-results/
+
+# Scraped data (may contain course content)
+tools/scraped-raw.json
+tools/flashcard-stubs.json
+tools/merged-report.json
+tools/extracted-*.json
